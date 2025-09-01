@@ -1,0 +1,12 @@
+arquivo .ipynb para usar o jupyter em celulas para testes
+comandos
+jupyter-notebook -> para abrir no terminal e executar os comandos no navegador
+python -m jupyter -> caso o comando não ache o path
+python -m venv .venv -> cria o modulo .venv
+python list -> lista todas as bibliotecas instaladas
+python freeze -> lista as bibliotecas com suas versoes para instalar
+python freeze > requirements.txt -> cria um arquivo texto e coloca dentro todas as bibliotecasdo freeze
+pip install -r .\requirements.txt -> instala de forma recursiva todas as bibliotecas do arquivo .txt
+--pode colocar o nome das bibliotecas a serem atualizadas no requirements 
+e depois roda python freeze > requirements.txt para atualizar o arquivo
+
